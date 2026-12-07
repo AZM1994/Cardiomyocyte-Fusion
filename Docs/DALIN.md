@@ -9,3 +9,5 @@ They include expression count matrix, barcodes, and feature matrix. There are si
 | 910_M4N     | 910      | male   | 4N           | ~10 months  | scRNA     | DARLIN mouse |
 | N5_M2N      | N5       | male   | 2N           | ~1.5 years  | scRNA     | DARLIN mouse |
 | N5_M4N      | N5       | male   | 4N           | ~1.5 years  | scRNA     | DARLIN mouse |
+
+Barcodes, feature matrix, count matrix are can be downloaded [here](https://drive.google.com/drive/folders/16Epg4zVyqdHOzXFMPEx8cB6yvCL-CcbY?usp=drive_link)
